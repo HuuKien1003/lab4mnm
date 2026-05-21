@@ -1,0 +1,13 @@
+# Không đẩy file upload ảnh thật (chỉ giữ placeholder)
+uploads/*.jpg
+uploads/*.png
+uploads/*.gif
+uploads/*.jpeg
+!uploads/.gitkeep
+
+# Không đẩy file zip
+*.zip
+
+# Editor
+.vscode/
+.idea/
